@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Local generated output
+work/
+output/
+*.svg
+*-preview.png
+*-append-whiteboard.xml
+
+# Local credentials and secrets
+.env
+.env.*
+auth.json
+*token*
+*secret*
+*credential*
+*.pem
+*.p12
+*.pfx
